@@ -2,8 +2,6 @@
 
 > Um trabalho que fiz na escola e que mostra o que a gente aprende no SENAI.
 
-![Equipe do Mundo Senai posando juntos, de camisa do evento, em frente ao cartaz e aos balões](mundo-senai.jpg)
-
 ## 📋 Súmula do projeto
 
 | | |
