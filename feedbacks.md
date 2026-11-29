@@ -1,7 +1,7 @@
 ## 🗣️ Depoimento
 
 <p align="center">
-  <img src="flavio-baroncelli.jpg" alt="Flávio Baroncelli, diretor" width="140">
+
 </p>
 
 > ### 💬 Feedback do diretor
